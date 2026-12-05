@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VariableScopeSample3", "Var
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringSample", "StringSample\StringSample.csproj", "{361E783A-5D9C-452A-95E5-1BDA5EBEAE1D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IfStatement", "IfStatement\IfStatement.csproj", "{7F5601AD-716B-4F4C-BDF5-C71610CC18A1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{361E783A-5D9C-452A-95E5-1BDA5EBEAE1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{361E783A-5D9C-452A-95E5-1BDA5EBEAE1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{361E783A-5D9C-452A-95E5-1BDA5EBEAE1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F5601AD-716B-4F4C-BDF5-C71610CC18A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F5601AD-716B-4F4C-BDF5-C71610CC18A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F5601AD-716B-4F4C-BDF5-C71610CC18A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F5601AD-716B-4F4C-BDF5-C71610CC18A1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
