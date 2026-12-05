@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IfStatement", "IfStatement\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForLoop", "ForLoop\ForLoop.csproj", "{61756D5C-F185-46A5-A9A7-1CEDFFBF36A2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArgumentsSample", "ArgumentsSample\ArgumentsSample.csproj", "{BFE47D71-1A15-4253-BFF5-11E9C65D5DDA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{61756D5C-F185-46A5-A9A7-1CEDFFBF36A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{61756D5C-F185-46A5-A9A7-1CEDFFBF36A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{61756D5C-F185-46A5-A9A7-1CEDFFBF36A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFE47D71-1A15-4253-BFF5-11E9C65D5DDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFE47D71-1A15-4253-BFF5-11E9C65D5DDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFE47D71-1A15-4253-BFF5-11E9C65D5DDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFE47D71-1A15-4253-BFF5-11E9C65D5DDA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
