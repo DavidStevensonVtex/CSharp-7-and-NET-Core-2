@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaticConstructorExample", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassesSample", "ClassesSample\ClassesSample.csproj", "{96A6504B-BCD1-4525-B119-49B1D58F278C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StructsSample", "StructsSample\StructsSample.csproj", "{C591B0B1-611D-49D6-8148-2E28786239FE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{96A6504B-BCD1-4525-B119-49B1D58F278C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{96A6504B-BCD1-4525-B119-49B1D58F278C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{96A6504B-BCD1-4525-B119-49B1D58F278C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C591B0B1-611D-49D6-8148-2E28786239FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C591B0B1-611D-49D6-8148-2E28786239FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C591B0B1-611D-49D6-8148-2E28786239FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C591B0B1-611D-49D6-8148-2E28786239FE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
