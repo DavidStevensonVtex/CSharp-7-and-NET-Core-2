@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathSample", "MathSample\MathSample.csproj", "{CEA551F7-42A0-492B-8DCE-13DD2BA025B9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaticConstructorExample", "StaticConstructorExample\StaticConstructorExample.csproj", "{B6C11A3F-CC7C-4520-8F67-DDD7EC8E5390}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{CEA551F7-42A0-492B-8DCE-13DD2BA025B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CEA551F7-42A0-492B-8DCE-13DD2BA025B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CEA551F7-42A0-492B-8DCE-13DD2BA025B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6C11A3F-CC7C-4520-8F67-DDD7EC8E5390}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6C11A3F-CC7C-4520-8F67-DDD7EC8E5390}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6C11A3F-CC7C-4520-8F67-DDD7EC8E5390}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6C11A3F-CC7C-4520-8F67-DDD7EC8E5390}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
