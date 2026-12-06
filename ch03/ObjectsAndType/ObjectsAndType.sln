@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StructsSample", "StructsSam
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReadonlyStructSample", "ReadonlyStructSample\ReadonlyStructSample.csproj", "{06E461CC-EC5C-4709-B01D-9C0312311544}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RefStructSample", "RefStructSample\RefStructSample.csproj", "{17AAE992-782B-44FC-8394-016F3EF1EE29}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{06E461CC-EC5C-4709-B01D-9C0312311544}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{06E461CC-EC5C-4709-B01D-9C0312311544}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{06E461CC-EC5C-4709-B01D-9C0312311544}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17AAE992-782B-44FC-8394-016F3EF1EE29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17AAE992-782B-44FC-8394-016F3EF1EE29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17AAE992-782B-44FC-8394-016F3EF1EE29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17AAE992-782B-44FC-8394-016F3EF1EE29}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
