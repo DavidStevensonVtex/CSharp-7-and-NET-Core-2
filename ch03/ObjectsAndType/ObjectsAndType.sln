@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InParameterSample", "InPara
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnumSample", "EnumSample\EnumSample.csproj", "{8C119FA3-1F64-4E19-983A-DF2B9B2284E2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExtensionMethods", "ExtensionMethods\ExtensionMethods.csproj", "{99653FA9-546C-4931-B803-C25CD250BB41}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +71,10 @@ Global
 		{8C119FA3-1F64-4E19-983A-DF2B9B2284E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8C119FA3-1F64-4E19-983A-DF2B9B2284E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8C119FA3-1F64-4E19-983A-DF2B9B2284E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99653FA9-546C-4931-B803-C25CD250BB41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99653FA9-546C-4931-B803-C25CD250BB41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99653FA9-546C-4931-B803-C25CD250BB41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99653FA9-546C-4931-B803-C25CD250BB41}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
