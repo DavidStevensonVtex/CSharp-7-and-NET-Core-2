@@ -12,12 +12,23 @@ namespace VirtualMethods
             Console.Write("Rectangle ");
             base.Move(newPosition);
         }
+
+        public override void Resize(int width, int height)
+        {
+            throw new NotImplementedException();
+        }
     }
 
     public class Ellipse : Shape
     {
         public Ellipse()
             : base() { }
+
+        public override void Resize(int width, int height)
+        {
+            Size.Width = width;
+            Size.Height = height;
+        }
 
         // Hide a method for versioning issues.
         new public void Move(Position newPosition)
