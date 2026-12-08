@@ -18,6 +18,12 @@ namespace InheritanceWithConstructors
 
     public class Shape
     {
+        public Shape(int width, int height, int x, int y)
+        {
+            Size = new Size { Width = width, Height = height };
+            Position = new Position { X = x, Y = y };
+        }
+
         public Position Position { get; } = new Position();
         public Size Size { get; } = new Size();
     }
