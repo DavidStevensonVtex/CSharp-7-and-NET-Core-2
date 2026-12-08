@@ -23,4 +23,9 @@ namespace VirtualMethods
 
         public virtual void Draw() => WriteLine($"Shape with {Position} and {Size}");
     }
+
+    public class Rectangle : Shape
+    {
+        public override void Draw() => WriteLine($"Rectangle with {Position} and {Size}");
+    }
 }
