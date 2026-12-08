@@ -1,10 +1,29 @@
-﻿namespace UsingInterfaces
+﻿using Wrox.ProCSharp;
+using Wrox.ProCSharp.JupiterBank;
+using Wrox.ProCSharp.VenusBank;
+using System;
+
+namespace UsingInterfaces
 {
-    internal class Program
+    class Program
     {
-        static void Main(string[] args)
+        static void Main()
         {
-            Console.WriteLine("Hello, World!");
+            IBankAccount venusAccount = new SaverAccount();
+            IBankAccount jupiterAccount = new GoldAccount();
+
+            venusAccount.PayIn(200);
+            venusAccount.Withdraw(100);
+            Console.WriteLine(venusAccount.ToString());
+
+            jupiterAccount.PayIn(500);
+            jupiterAccount.Withdraw(600);
+            jupiterAccount.Withdraw(100);
+            Console.WriteLine(jupiterAccount.ToString());
         }
     }
 }
+
+// Venus Bank Saver: Balance = $100.00
+// Withdrawal attempt failed.
+// Venus Bank Saver: Balance = $400.00
