@@ -16,10 +16,12 @@ namespace VirtualMethods
         public override string ToString() => $"Width: {Width}, Height: {Height}";
     }
 
-    public class Shape
+    public abstract class Shape
     {
         public Position Position { get; } = new Position();
         public Size Size { get; } = new Size();
+
+        public abstract void Resize(int width, int height); // abstract method
 
         public virtual void Draw() => WriteLine($"Shape with {Position} and {Size}");
 
