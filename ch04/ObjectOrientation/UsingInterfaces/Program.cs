@@ -10,20 +10,16 @@ namespace UsingInterfaces
         static void Main()
         {
             IBankAccount venusAccount = new SaverAccount();
-            IBankAccount jupiterAccount = new GoldAccount();
+            ITransferBankAccount jupiterAccount = new CurrentAccount();
 
             venusAccount.PayIn(200);
-            venusAccount.Withdraw(100);
-            Console.WriteLine(venusAccount.ToString());
-
             jupiterAccount.PayIn(500);
-            jupiterAccount.Withdraw(600);
-            jupiterAccount.Withdraw(100);
+            jupiterAccount.TransferTo(venusAccount, 100);
+            Console.WriteLine(venusAccount.ToString());
             Console.WriteLine(jupiterAccount.ToString());
         }
     }
 }
 
-// Venus Bank Saver: Balance = $100.00
-// Withdrawal attempt failed.
-// Venus Bank Saver: Balance = $400.00
+// Venus Bank Saver: Balance = $300.00
+// Jupiter Bank Current Account: Balance = $400.00
