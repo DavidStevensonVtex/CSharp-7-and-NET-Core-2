@@ -22,10 +22,12 @@ namespace VirtualMethods
         public Size Size { get; } = new Size();
 
         public virtual void Draw() => WriteLine($"Shape with {Position} and {Size}");
-    }
 
-    public class Rectangle : Shape
-    {
-        public override void Draw() => WriteLine($"Rectangle with {Position} and {Size}");
+        public virtual void Move(Position newPosition)
+        {
+            Position.X = newPosition.X;
+            Position.Y = newPosition.Y;
+            WriteLine($"moves to {Position}");
+        }
     }
 }
