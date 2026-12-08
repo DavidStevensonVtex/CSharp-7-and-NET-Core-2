@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VirtualMethods", "VirtualMe
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InheritanceWithConstructors", "InheritanceWithConstructors\InheritanceWithConstructors.csproj", "{702E4A08-5511-4910-8323-1CC9080965ED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsingInterfaces", "UsingInterfaces\UsingInterfaces.csproj", "{32B59B69-D117-4FED-8A23-06FA2D6BA4E6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{702E4A08-5511-4910-8323-1CC9080965ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{702E4A08-5511-4910-8323-1CC9080965ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{702E4A08-5511-4910-8323-1CC9080965ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32B59B69-D117-4FED-8A23-06FA2D6BA4E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32B59B69-D117-4FED-8A23-06FA2D6BA4E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32B59B69-D117-4FED-8A23-06FA2D6BA4E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32B59B69-D117-4FED-8A23-06FA2D6BA4E6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
