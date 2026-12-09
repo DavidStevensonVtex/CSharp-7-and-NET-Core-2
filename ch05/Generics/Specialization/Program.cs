@@ -15,6 +15,9 @@ namespace Wrox.ProCSharp.Generics
 
         public void Foo<T>(int obj1, T obj2) =>
             Console.WriteLine($"Foo<T>(int obj1, T obj2); {obj2.GetType().Name}");
+
+        public void Bar<T>(T obj) =>
+            Foo(obj);
     }
 
     class Program
@@ -26,6 +29,7 @@ namespace Wrox.ProCSharp.Generics
             test.Foo("abc");
             test.Foo("abc", 42);
             test.Foo(33, "abc");
+            test.Bar(44);
         }
     }
 }
@@ -35,3 +39,4 @@ namespace Wrox.ProCSharp.Generics
 //Foo<T>(T obj), obj type: String
 //Foo<T1, T2>(T1 obj1, T2 obj2); String Int32
 //Foo<T>(int obj1, T obj2); String
+//Foo<T>(T obj), obj type: Int32
