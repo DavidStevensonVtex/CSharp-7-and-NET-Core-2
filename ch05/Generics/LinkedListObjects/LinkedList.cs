@@ -17,8 +17,10 @@ namespace Wrox.ProCSharp.Generics
             }
             else
             {
+                LinkedListNode previous = Last;
                 Last.Next = newNode;
                 Last = newNode;
+                Last.Prev = previous;
             }
             return newNode;
         }
