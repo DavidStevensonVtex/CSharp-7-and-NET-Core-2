@@ -12,11 +12,16 @@ namespace Variance
             {
                 Console.WriteLine(shapes[i]);
             }
+
+            IDisplay<Shape> shapeDisplay = new ShapeDisplay();
+            IDisplay<Rectangle> rectangleDisplay = shapeDisplay;
+            rectangleDisplay.Show(rectangles[0]);
         }
     }
 }
 
-// Output
-// Width: 5, Height: 2
-// Width: 7, Height: 3
-// Width: 2.9, Height: 4.5
+// Output:
+//Width: 5, Height: 2
+//Width: 7, Height: 3
+//Width: 2.9, Height: 4.5
+//Rectangle Width: 5, Height: 2
