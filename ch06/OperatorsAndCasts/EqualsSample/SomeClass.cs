@@ -1,0 +1,6 @@
+﻿namespace EqualsSample
+{
+    class SomeClass
+    {
+    }
+}

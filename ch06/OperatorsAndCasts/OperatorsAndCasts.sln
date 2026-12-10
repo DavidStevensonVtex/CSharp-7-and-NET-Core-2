@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NullableTypesSample", "Null
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BinaryCalculations", "BinaryCalculations\BinaryCalculations.csproj", "{EC7F3349-23EB-4972-8FFD-12318BBBEC3A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EqualsSample", "EqualsSample\EqualsSample.csproj", "{C6D36D93-A9F6-4933-9878-13F86FC96306}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{EC7F3349-23EB-4972-8FFD-12318BBBEC3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC7F3349-23EB-4972-8FFD-12318BBBEC3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC7F3349-23EB-4972-8FFD-12318BBBEC3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6D36D93-A9F6-4933-9878-13F86FC96306}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6D36D93-A9F6-4933-9878-13F86FC96306}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6D36D93-A9F6-4933-9878-13F86FC96306}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6D36D93-A9F6-4933-9878-13F86FC96306}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
