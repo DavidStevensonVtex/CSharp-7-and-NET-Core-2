@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EqualsSample", "EqualsSampl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OperatorOverloadingSample", "OperatorOverloadingSample\OperatorOverloadingSample.csproj", "{661B8BCA-3C5D-48B0-BAF6-D1EF4EB4F1E6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OperatorOverloadingSample2", "OperatorOverloadingSample2\OperatorOverloadingSample2.csproj", "{442E924F-9059-447A-8165-E85D0D5D6C45}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{661B8BCA-3C5D-48B0-BAF6-D1EF4EB4F1E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{661B8BCA-3C5D-48B0-BAF6-D1EF4EB4F1E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{661B8BCA-3C5D-48B0-BAF6-D1EF4EB4F1E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{442E924F-9059-447A-8165-E85D0D5D6C45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{442E924F-9059-447A-8165-E85D0D5D6C45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{442E924F-9059-447A-8165-E85D0D5D6C45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{442E924F-9059-447A-8165-E85D0D5D6C45}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
