@@ -1,10 +1,33 @@
-﻿namespace SortingSample
+﻿using Wrox.ProCSharp.Arrays;
+
+namespace SortingSample
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             SortNames();
+            Console.WriteLine();
+            SortPersons(GetPersons());
+        }
+
+        static Person[] GetPersons()
+        {
+            return new Person[] {
+                new Person { FirstName="Damon", LastName="Hill" },
+                new Person { FirstName="Niki", LastName="Lauda" },
+                new Person { FirstName="Ayrton", LastName="Senna" },
+                new Person { FirstName="Graham", LastName="Hill" }
+             };
+        }
+
+        static void SortPersons(Person[] persons)
+        {
+            Array.Sort(persons);
+            foreach (Person p in persons)
+            {
+                Console.WriteLine($"{p.LastName,-7} {p.FirstName}");
+            }
         }
 
         static void SortNames()
