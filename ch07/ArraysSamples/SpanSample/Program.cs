@@ -9,8 +9,22 @@
             Span<int> span2 = CreateSlices(span1);
             DisplaySpan("content of span2", span2);
             ChangeValues(span1, span2);
+            ReadonlySpan(span1);
         }
 
+        private static void ReadonlySpan(Span<int> span1)
+        {
+            Console.WriteLine(nameof(ReadonlySpan));
+            int[] arr = span1.ToArray();
+            ReadOnlySpan<int> readOnlySpan1 = new ReadOnlySpan<int>(arr);
+            DisplaySpan("readOnlySpan1", readOnlySpan1);
+
+            ReadOnlySpan<int> readOnlySpan2 = span1;
+            DisplaySpan("readOnlySpan2", readOnlySpan2);
+            ReadOnlySpan<int> readOnlySpan3 = arr;
+            DisplaySpan("readOnlySpan3", readOnlySpan3);
+            Console.WriteLine();
+        }
 
         private static void ChangeValues(Span<int> span1, Span<int> span2)
         {
