@@ -11,8 +11,22 @@ namespace SimpleArrays
             int[] myArray3 = { 4, 7, 11, 2 };
 
             SimpleArrays();
+            TwoDim();
         }
 
+        static void TwoDim()
+        {
+            int[,] twodim = new int[3, 3];
+            twodim[0, 0] = 1;
+            twodim[0, 1] = 2;
+            twodim[0, 2] = 3;
+            twodim[1, 0] = 4;
+            twodim[1, 1] = 5;
+            twodim[1, 2] = 6;
+            twodim[2, 0] = 7;
+            twodim[2, 1] = 8;
+            twodim[2, 2] = 9;
+        }
         static void SimpleArrays()
         {
             var myPersons = new Person[2];
