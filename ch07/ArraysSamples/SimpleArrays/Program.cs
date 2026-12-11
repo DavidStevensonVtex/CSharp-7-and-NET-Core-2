@@ -15,6 +15,17 @@ namespace SimpleArrays
             ThreeDim();
             Jagged();
             ArrayClass();
+            CopyArrays();
+        }
+
+        static void CopyArrays()
+        {
+            Person[] beatles = {
+                     new Person("John", "Lennon"),
+                     new Person("Paul", "McCartney")
+                   };
+
+            Person[] beatlesClone = (Person[])beatles.Clone();
         }
 
         static void ArrayClass()
