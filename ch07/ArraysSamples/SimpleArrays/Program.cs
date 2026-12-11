@@ -13,6 +13,25 @@ namespace SimpleArrays
             SimpleArrays();
             TwoDim();
             ThreeDim();
+            Jagged();
+        }
+
+        static void Jagged()
+        {
+            int[][] jagged = new int[3][];
+            jagged[0] = new int[2] { 1, 2 };
+            jagged[1] = new int[6] { 3, 4, 5, 6, 7, 8 };
+            jagged[2] = new int[3] { 9, 10, 11 };
+
+            for (int row = 0; row < jagged.Length; row++)
+            {
+                for (int element = 0;
+                   element < jagged[row].Length; element++)
+                {
+                    Console.WriteLine(
+                       $"row: {row}, element: {element}, value: {jagged[row][element]}");
+                }
+            }
         }
 
         static void ThreeDim()
