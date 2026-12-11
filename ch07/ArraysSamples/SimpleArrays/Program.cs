@@ -14,8 +14,36 @@ namespace SimpleArrays
             TwoDim();
             ThreeDim();
             Jagged();
+            ArrayClass();
         }
 
+        static void ArrayClass()
+        {
+            Array intArray1 = Array.CreateInstance(typeof(int), 5);
+            for (int i = 0; i < 5; i++)
+            {
+                intArray1.SetValue(33, i);
+            }
+            for (int i = 0; i < 5; i++)
+            {
+                Console.WriteLine(intArray1.GetValue(i));
+            }
+
+            int[] lengths = { 2, 3 };
+            int[] lowerBounds = { 1, 10 };
+            Array racers = Array.CreateInstance(typeof(Person), lengths, lowerBounds);
+            racers.SetValue(new Person("Alain", "Prost"), 1, 10);
+            racers.SetValue(new Person("Emerson", "Fittipaldi"), 1, 11);
+
+            racers.SetValue(new Person("Ayrton", "Senna"), 1, 12);
+            racers.SetValue(new Person("Michael", "Schumacher"), 2, 10);
+            racers.SetValue(new Person("Fernando", "Alonso"), 2, 11);
+            racers.SetValue(new Person("Jenson", "Button"), 2, 12);
+
+            Person[,] racers2 = (Person[,])racers;
+            Person first = racers2[1, 10];
+            Person last = racers2[2, 12];
+        }
         static void Jagged()
         {
             int[][] jagged = new int[3][];
