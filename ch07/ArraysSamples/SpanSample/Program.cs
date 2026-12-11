@@ -5,9 +5,35 @@
         static void Main(string[] args)
         {
             Span<int> span1 = IntroSpans();
+            DisplaySpan("content of span1", span1);
             Span<int> span2 = CreateSlices(span1);
+            DisplaySpan("content of span2", span2);
+            ChangeValues(span1, span2);
         }
 
+
+        private static void ChangeValues(Span<int> span1, Span<int> span2)
+        {
+            Console.WriteLine(nameof(ChangeValues));
+            Span<int> span4 = span1.Slice(start: 4);
+            span4.Clear();
+            DisplaySpan("content of span1", span1);
+            Span<int> span5 = span2.Slice(start: 3, length: 3);
+            DisplaySpan("content of span5", span5);
+            span5.Fill(42);
+            DisplaySpan("content of span5", span5);
+
+            DisplaySpan("content of span2", span2);
+            span5.CopyTo(span1);
+            DisplaySpan("content of span1", span1);
+
+            if (!span1.TryCopyTo(span4))
+            {
+                Console.WriteLine("Couldn't copy span1 to span4 because span4 is too small");
+                Console.WriteLine($"length of span4: {span4.Length}, length of span1: {span1.Length}");
+            }
+            Console.WriteLine();
+        }
 
         private static Span<int> CreateSlices(Span<int> span1)
         {
