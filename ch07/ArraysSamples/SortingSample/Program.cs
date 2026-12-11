@@ -9,6 +9,19 @@ namespace SortingSample
             SortNames();
             Console.WriteLine();
             SortPersons(GetPersons());
+            Console.WriteLine();
+            SortUsingPersonComparer(GetPersons());
+        }
+
+        static void SortUsingPersonComparer(Person[] persons)
+        {
+            Array.Sort(persons,
+                new PersonComparer(PersonCompareType.FirstName));
+
+            foreach (Person p in persons)
+            {
+                Console.WriteLine(p);
+            }
         }
 
         static Person[] GetPersons()
