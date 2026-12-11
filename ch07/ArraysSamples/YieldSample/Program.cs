@@ -1,4 +1,6 @@
-﻿namespace YieldSample
+﻿using System.Collections;
+
+namespace YieldSample
 {
     class HelloCollection
     {
@@ -15,6 +17,15 @@
             HelloWorld();
             Console.WriteLine();
             MusicTitles();
+            Console.WriteLine();
+
+            var game = new GameMoves();
+
+            IEnumerator enumerator = game.Cross();
+            while (enumerator.MoveNext())
+            {
+                enumerator = enumerator.Current as IEnumerator;
+            }
         }
 
         static void MusicTitles()
