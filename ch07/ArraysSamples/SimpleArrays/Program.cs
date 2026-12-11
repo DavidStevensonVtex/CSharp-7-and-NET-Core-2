@@ -12,6 +12,18 @@ namespace SimpleArrays
 
             SimpleArrays();
             TwoDim();
+            ThreeDim();
+        }
+
+        static void ThreeDim()
+        {
+            int[,,] threedim = {
+                    { { 1, 2 }, { 3, 4 } },
+                    { { 5, 6 }, { 7, 8 } },
+                    { { 9, 10 }, { 11, 12 } }
+                   };
+
+            Console.WriteLine(threedim[0, 1, 1]);
         }
 
         static void TwoDim()
