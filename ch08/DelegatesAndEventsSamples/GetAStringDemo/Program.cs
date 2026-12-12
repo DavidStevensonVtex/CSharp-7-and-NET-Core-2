@@ -25,3 +25,8 @@
         }
     }
 }
+
+// Output
+//String is 40
+//String is $34.50
+//String is Dollar
