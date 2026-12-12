@@ -5,6 +5,16 @@
         static void Main(string[] args)
         {
             SimpleDemos();
+
+            string mid = ", middle part,";
+            Func<string, string> lambda = param =>
+            {
+                param += mid;
+                param += " and this was added to the string.";
+                return param;
+            };
+            Console.WriteLine(lambda("Start of string"));
+            Console.WriteLine();
         }
 
         static void SimpleDemos()
@@ -45,3 +55,4 @@
 //Value is 2, result of operation is 4
 //Value is 7.94, result of operation is 63.043600000000005
 //Value is 1.414, result of operation is 1.9993959999999997
+//Start of string, middle part, and this was added to the string.
