@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BubbleSorter", "BubbleSorte
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MulticastDelegates", "MulticastDelegates\MulticastDelegates.csproj", "{F43E1DA6-F51A-4DF3-B541-BE9CA2A6AD73}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MulticastDelegatesUsingInvocationList", "MulticastDelegatesUsingInvocationList\MulticastDelegatesUsingInvocationList.csproj", "{0B4CB2EC-D509-4C1F-89F0-E6A9772F8B01}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{F43E1DA6-F51A-4DF3-B541-BE9CA2A6AD73}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F43E1DA6-F51A-4DF3-B541-BE9CA2A6AD73}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F43E1DA6-F51A-4DF3-B541-BE9CA2A6AD73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B4CB2EC-D509-4C1F-89F0-E6A9772F8B01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B4CB2EC-D509-4C1F-89F0-E6A9772F8B01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B4CB2EC-D509-4C1F-89F0-E6A9772F8B01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B4CB2EC-D509-4C1F-89F0-E6A9772F8B01}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
