@@ -2,13 +2,13 @@
 
 namespace Wrox.ProCSharp.Delegates
 {
-    delegate double DoubleOp(double x);
+    //delegate double DoubleOp(double x);
 
     class Program
     {
         static void Main()
         {
-            DoubleOp[] operations =
+            Func<double, double> [] operations =
             {
                 MathOperations.MultiplyByTwo,
                 MathOperations.Square
@@ -25,7 +25,7 @@ namespace Wrox.ProCSharp.Delegates
             }
         }
 
-        static void ProcessAndDisplayNumber(DoubleOp action, double value) =>
+        static void ProcessAndDisplayNumber(Func<double, double> action, double value) =>
             Console.WriteLine($"Value is {value}, result of operation is {action(value)}");
     }
 }
