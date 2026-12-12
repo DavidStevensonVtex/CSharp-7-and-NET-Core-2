@@ -15,6 +15,9 @@
             };
             Console.WriteLine(lambda("Start of string"));
             Console.WriteLine();
+
+            ClosureWithModification();
+            ClosureWithForEach();
         }
 
         static void SimpleDemos()
@@ -44,6 +47,33 @@
             Console.WriteLine($"Value is {value}, result of operation is {result}");
         }
 
+        static void ClosureWithModification()
+        {
+            Console.WriteLine(nameof(ClosureWithModification));
+            int someVal = 5;
+            Func<int, int> f = x => x + someVal;
+
+            someVal = 7;
+
+            Console.WriteLine(f(3));    // 10, not 8
+            Console.WriteLine();
+        }
+
+        static void ClosureWithForEach()
+        {
+            Console.WriteLine(nameof(ClosureWithForEach));
+            var values = new List<int>() { 10, 20, 30 };
+            var funcs = new List<Func<int>>();
+            foreach (var val in values)
+            {
+                funcs.Add(() => val);
+            }
+            foreach (var f in funcs)
+            {
+                Console.WriteLine(f());
+            }
+            Console.WriteLine();
+        }
     }
 }
 
@@ -56,3 +86,11 @@
 //Value is 7.94, result of operation is 63.043600000000005
 //Value is 1.414, result of operation is 1.9993959999999997
 //Start of string, middle part, and this was added to the string.
+
+//ClosureWithModification
+//10
+
+//ClosureWithForEach
+//10
+//20
+//30
