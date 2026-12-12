@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnonymousMethods", "Anonymo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaExpressions", "LambdaExpressions\LambdaExpressions.csproj", "{E30B5802-224D-44B8-AAC2-3DE69D6C9CB2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventSample", "EventSample\EventSample.csproj", "{1DC8CA72-366A-4F8C-85EC-FECCBB6EA6E6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{E30B5802-224D-44B8-AAC2-3DE69D6C9CB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E30B5802-224D-44B8-AAC2-3DE69D6C9CB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E30B5802-224D-44B8-AAC2-3DE69D6C9CB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DC8CA72-366A-4F8C-85EC-FECCBB6EA6E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DC8CA72-366A-4F8C-85EC-FECCBB6EA6E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DC8CA72-366A-4F8C-85EC-FECCBB6EA6E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DC8CA72-366A-4F8C-85EC-FECCBB6EA6E6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
