@@ -8,7 +8,22 @@ namespace StringFormats
         {
             MoreFormattableString();
             FormattedStringDemo();
+            DateAndNumbers();
+            UseCustomIFormattable();
+            Console.ReadLine();
         }
+
+        static void UseCustomIFormattable()
+        {
+            Console.WriteLine("\nUseCustomIFormattable");
+            var p1 = new Person("Stephanie", "Nagel");
+            Console.WriteLine(p1.ToString("F"));
+            Console.WriteLine($"{p1:F}");
+        }
+        // Output
+        //UseCustomIFormattable
+        //Stephanie
+        //Stephanie
 
         public static void MoreFormattableString()
         {
@@ -75,5 +90,30 @@ namespace StringFormats
                 Console.WriteLine($"Argument {i}: {s.GetArgument(i)}");
             }
         }
+
+        public static void DateAndNumbers()
+        {
+            Console.WriteLine("\nDateAndNumbers");
+            var now = new DateTime(2025, 2, 1);
+            Console.WriteLine($"{now:D}");
+            Console.WriteLine($"{now:d}");
+            Console.WriteLine($"{now:dd-MMM-yyyy}");
+
+            int i = 2477;
+            Console.WriteLine($"{i:n} {i:e} {i:x} {i:c}");
+            double d = 3.1415;
+            Console.WriteLine($"{d:###.###}");
+            Console.WriteLine($"{d:000.000}");
+            Console.WriteLine($"{i:n2}");
+        }
+        // Output:
+        //DateAndNumbers
+        //Saturday, February 1, 2025
+        //2/1/2025
+        //01-Feb-2025
+        //2,477.00 2.477000e+003 9ad $2,477.00
+        //3.142
+        //003.142
+        //2,477.00
     }
 }
