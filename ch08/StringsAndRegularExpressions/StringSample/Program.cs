@@ -1,10 +1,41 @@
-﻿namespace StringSample
+﻿using System.Text;
+
+namespace StringSample
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             SimpleStrings();
+            UsingStringBuilder();
+            Console.ReadLine();
+        }
+
+        public static void UsingStringBuilder()
+        {
+            var greetingBuilder =
+                new StringBuilder("Hello from all the people at Wrox Press. ", 150);
+            greetingBuilder.Append("We do hope you enjoy this book as much as we " +
+                "enjoyed writing it");
+
+            Console.WriteLine("Not Encoded:\n" + greetingBuilder);
+
+            for (int i = 'z'; i >= 'a'; i--)
+            {
+                char old1 = (char)i;
+                char new1 = (char)(i + 1);
+                greetingBuilder = greetingBuilder.Replace(old1, new1);
+            }
+
+            for (int i = 'Z'; i >= 'A'; i--)
+            {
+                char old1 = (char)i;
+                char new1 = (char)(i + 1);
+                greetingBuilder = greetingBuilder.Replace(old1, new1);
+            }
+
+            Console.WriteLine("Encoded:\n" + greetingBuilder);
+
         }
 
         public static void SimpleStrings()
@@ -38,3 +69,7 @@
 //Hello from all the people at Wrox Press. We do hope you enjoy this book as much as we enjoyed writing it.
 //Encoded:
 // Ifmmp gspn bmm uif qfpqmf bu Xspy Qsftt. Xf ep ipqf zpv fokpz uijt cppl bt nvdi bt xf fokpzfe xsjujoh ju.
+//Not Encoded:
+//Hello from all the people at Wrox Press. We do hope you enjoy this book as much as we enjoyed writing it
+//Encoded:
+//Ifmmp gspn bmm uif qfpqmf bu Xspy Qsftt. Xf ep ipqf zpv fokpz uijt cppl bt nvdi bt xf fokpzfe xsjujoh ju
