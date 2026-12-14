@@ -20,6 +20,7 @@ namespace RegularExpressionPlayground
         static void Main(string[] args)
         {
             Find1(text);
+            Find2(text);
         }
 
         public static void Find1(string text)
@@ -36,8 +37,8 @@ namespace RegularExpressionPlayground
 
         // Output
         //No.of matches: 6
-        //Index: 7,       String: ion,    ofessional C#
-        //Index: 172,     String: ion,    truction on t
+        //Index: 7,   String: ion,    ofessional C#
+        //Index: 172, String: ion,    truction on t
         //Index: 300, String: ion,    undation, and
         //Index: 334, String: ion,    lanations, no
         //Index: 481, String: ion,    ofessional-le
@@ -61,5 +62,18 @@ namespace RegularExpressionPlayground
                   $"{text.Substring(index - charsBefore, charsToDisplay)}");
             }
         }
+
+        public static void Find2(string text)
+        {
+            Console.WriteLine("Find2\n");
+            const string pattern = @"\ba\S*ure\b";
+            MatchCollection matches = Regex.Matches(text, pattern,
+                RegexOptions.IgnoreCase);
+            WriteMatches(text, matches);
+            Console.WriteLine();
+        }
+        // Output
+        // No. of matches: 1
+        //Index: 506,     String: architecture,   f C# architecture and
     }
 }
