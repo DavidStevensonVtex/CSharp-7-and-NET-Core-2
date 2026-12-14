@@ -23,7 +23,44 @@ namespace RegularExpressionPlayground
             Find1(text);
             Find2(text);
             Groups();
+            NamedGroups();
         }
+
+        public static void NamedGroups()
+        {
+            Console.WriteLine("NamedGroups\n");
+            string line = "Hey, I've just found this amazing URI at http:// what was it --oh yes https://www.wrox.com or http://www.wrox.com:80";
+
+            string pattern = @"\b(?<protocol>https?)(?:://)(?<address>[.\w]+)([\s:](?<port>[\d]{2,4})?)\b";
+            Regex r = new Regex(pattern, RegexOptions.ExplicitCapture);
+
+            MatchCollection mc = r.Matches(line);
+            foreach (Match m in mc)
+            {
+                Console.WriteLine($"match: {m} at {m.Index}");
+
+                foreach (var groupName in r.GetGroupNames())
+                {
+                    Console.WriteLine($"match for {groupName}: {m.Groups[groupName].Value}");
+                }
+                Console.WriteLine();
+            }
+            Console.WriteLine();
+        }
+        //NamedGroups
+
+        //match: https://www.wrox.com  at 70
+        //match for 0: https://www.wrox.com
+        //match for protocol: https
+        //match for address: www.wrox.com
+        //match for port:
+
+        //match: http://www.wrox.com:80 at 94
+        //match for 0: http://www.wrox.com:80
+        //match for protocol: http
+        //match for address: www.wrox.com
+        //match for port: 80
+
 
         public static void Groups()
         {
