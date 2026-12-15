@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StackSample", "StackSample\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedListSample", "LinkedListSample\LinkedListSample.csproj", "{B0420393-2680-4829-B2AC-B1A90FFBE51A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SortedListSample", "SortedListSample\SortedListSample.csproj", "{C9A57AA3-591C-4F40-AC83-558EF1FA260E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{B0420393-2680-4829-B2AC-B1A90FFBE51A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B0420393-2680-4829-B2AC-B1A90FFBE51A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B0420393-2680-4829-B2AC-B1A90FFBE51A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9A57AA3-591C-4F40-AC83-558EF1FA260E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9A57AA3-591C-4F40-AC83-558EF1FA260E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9A57AA3-591C-4F40-AC83-558EF1FA260E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9A57AA3-591C-4F40-AC83-558EF1FA260E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
