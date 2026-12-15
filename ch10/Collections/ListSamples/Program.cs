@@ -56,6 +56,32 @@ namespace ListSamples
             //Niki Lauda
             //Alain Prost
 
+            // searching
+            int index1 = racers.IndexOf(mario);
+            int index2 = racers.FindIndex(new FindCountry("Finland").FindCountryPredicate);
+            int index3 = racers.FindIndex(r => r.Country == "Finland");
+            Racer racer = racers.Find(r => r.FirstName == "Niki");
+            List<Racer> bigWinners = racers.FindAll(r => r.Wins > 20);
+            foreach (Racer r in bigWinners)
+            {
+                Console.WriteLine($"{r:A}");
+            }
+
+            Console.WriteLine();
+            //Michael Schumacher, Country: Germany Wins: 91
+            //Niki Lauda, Country: Austria Wins: 25
+            //Alain Prost, Country: France Wins: 51
+
+            // remove elements
+
+            if (!racers.Remove(graham))
+            {
+                Console.WriteLine("object not found in collection");
+            }
+
+            var racers2 = new List<Racer>(new Racer[] {
+               new Racer(12, "Jochen", "Rindt", "Austria", 6),
+               new Racer(22, "Ayrton", "Senna", "Brazil", 41) });
         }
     }
 }
