@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListSamples", "ListSamples\ListSamples.csproj", "{4F4C342C-B0C7-4272-8228-D054C4E2373B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueueSample", "QueueSample\QueueSample.csproj", "{A294A139-BC4F-4BDA-984F-B7353DA93D65}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{4F4C342C-B0C7-4272-8228-D054C4E2373B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4F4C342C-B0C7-4272-8228-D054C4E2373B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4F4C342C-B0C7-4272-8228-D054C4E2373B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A294A139-BC4F-4BDA-984F-B7353DA93D65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A294A139-BC4F-4BDA-984F-B7353DA93D65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A294A139-BC4F-4BDA-984F-B7353DA93D65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A294A139-BC4F-4BDA-984F-B7353DA93D65}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
