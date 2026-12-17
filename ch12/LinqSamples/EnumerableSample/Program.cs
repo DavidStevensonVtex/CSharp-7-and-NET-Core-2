@@ -5,6 +5,7 @@
         static void Main(string[] args)
         {
             FilteringSamples.Execute();
+            CompoundFromSamples.Execute();
         }
     }
 }
