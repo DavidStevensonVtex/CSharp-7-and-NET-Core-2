@@ -6,6 +6,7 @@
         {
             FilteringSamples.Execute();
             CompoundFromSamples.Execute();
+            SortingSamples.Execute();
         }
     }
 }
