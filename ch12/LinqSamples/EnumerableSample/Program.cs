@@ -8,6 +8,7 @@
             CompoundFromSamples.Execute();
             SortingSamples.Execute();
             GroupingSamples.Execute();
+            JoinSamples.Execute();
         }
     }
 }
