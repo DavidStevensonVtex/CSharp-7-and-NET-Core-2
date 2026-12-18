@@ -7,6 +7,7 @@
             FilteringSamples.Execute();
             CompoundFromSamples.Execute();
             SortingSamples.Execute();
+            GroupingSamples.Execute();
         }
     }
 }
