@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">PERSONAL ORGANIZER</p>
+      <h1>Task manager</h1>
+      <p class="subtitle">Keep your day moving, one task at a time.</p>
+    </header>
+
+    <section class="task-panel" aria-labelledby="task-heading">
+      <div class="panel-heading">
+        <h2 id="task-heading">My tasks</h2>
+        <span id="task-count" class="task-count">0 tasks</span>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-title">Task title</label>
+        <input id="task-title" name="title" type="text" maxlength="200" placeholder="What needs to be done?" autocomplete="off" required>
+        <button type="submit">Add task</button>
+      </form>
+      <p id="form-error" class="error" role="alert" hidden></p>
+
+      <div id="empty-state" class="empty-state">
+        <span class="empty-icon" aria-hidden="true">?</span>
+        <h3>No tasks yet</h3>
+        <p>Add your first task to get started.</p>
+      </div>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+</body>
+</html>
